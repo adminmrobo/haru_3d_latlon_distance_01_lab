@@ -1,0 +1,9 @@
+Illustration, wide 16:9. A single comic scene without panel borders.
+Style: detailed 16-bit SNES-era RPG pixel art, crisp hard pixel edges, limited palette, clean thick dark outlines, dithering shading.
+Reference image 1: identity sheet, JUPANBOT.
+Reference image 2: the flat map, its continents and pin positions.
+Reference image 3: pixel-art style, line weight and color mood only; do not copy its characters, fish or composition.
+Character: JUPANBOT: boxy beige retro robot, dark-green CRT monitor face with a simple light-green pixel expression, short antenna with a small dark-brown tip, gray segmented arms, tank treads, holding a wooden abacus.
+Scene: behind JUPANBOT hangs a large flat world map (Europe to East Asia, continents shaped as in reference image 2) with a red pin in Korea and a blue pin in Britain, covered by a grid of perfectly equal squares. JUPANBOT stands proudly in front, flicking its abacus so that small sparkles fly, with a smug confident pixel face on its screen. Bright white lab, comedic mood. JUPANBOT is the only character.
+Draw each character once, and only the characters named above.
+No text, letters, numbers or logos in the image.

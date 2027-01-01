@@ -1,0 +1,18 @@
+Website top cover illustration, wide 16:9.
+Style: detailed 16-bit SNES-era RPG pixel art, crisp hard pixel edges, limited palette, clean thick dark outlines, dithering shading.
+Reference image 1: identity sheet, HARU.
+Reference image 2: identity sheet, left SIA, right MOA.
+Reference image 3: identity sheet, left the FRUIT FLY RESEARCHER, right JUPANBOT.
+Reference image 4: the globe, its continents, pins and paths.
+Reference image 5: pixel-art style, line weight and color mood only; do not copy its characters, fish or composition.
+Character: HARU, lab assistant: long straight pink hair with a navy-blue streak in the center of the bangs and navy streaks down the lengths, two hair buns on top, one ahoge strand, big blue eyes, lavender hoodie under an open white lab coat, blue jeans, lavender sneakers.
+Character: SIA, intern: waist-long straight jet-black hair with side-swept bangs, calm gray eyes, small silver drop earrings, long-sleeved charcoal-black long dress with puffed shoulders and white lace cuffs, white high collar with a large gray bow, ankle-long white frilled apron. Nothing on her hair.
+Character: MOA, intern: waist-long ash-beige hair with slightly wavy ends and even bangs, white frilled headband with a white ribbon above her left ear, big round amber eyes, white shirt with a red-and-navy plaid ribbon tie, camel knit cardigan, white frilled apron, black skirt.
+Character: FRUIT FLY RESEARCHER: small anthropomorphic fruit fly, big red compound eyes, blue-and-gold helmet with pink and blue cable antennae, translucent wings, black body in a white lab coat.
+Character: JUPANBOT: boxy beige retro robot, dark-green CRT monitor face with a simple light-green pixel expression, short antenna with a small dark-brown tip, gray segmented arms, tank treads, holding a wooden abacus.
+Setting: a bright white 3D coordinate lab room with a light-gray grid floor. In the center floats a large pixel globe showing Eurasia exactly as in reference image 4, with two glowing pins and two paths between them: a drooping red-orange path and a shorter golden path arching to the north. A green axis rises through the north pole, a red-orange axis points right and a blue axis points left.
+Layout: HARU at the left front points up at the golden path with sparkling eyes. SIA at the right holds a long wooden ruler. MOA waves from a small floating video screen near the blue pin. JUPANBOT at the lower right flicks its abacus. The FRUIT FLY RESEARCHER at the lower left holds a peeled orange. Keep all heads and the whole globe away from the top and bottom edges. Cheerful, clean, educational mood.
+Reference images that show several characters side by side are only identity sheets; do not copy their side-by-side layout.
+Draw each character once, and only the characters named above.
+The human women are adults in their early twenties, about 7 heads tall.
+No text, letters, numbers or logos in the image.

@@ -1,0 +1,12 @@
+Illustration, wide 16:9.
+Style: detailed 16-bit SNES-era RPG pixel art, crisp hard pixel edges, limited palette, clean thick dark outlines, dithering shading.
+Reference image 1: identity sheet, HARU.
+Reference image 2: identity sheet, SIA.
+Reference image 3: the globe, its continents, pins and paths.
+Reference image 4: pixel-art style, line weight and color mood only; do not copy its characters, fish or composition.
+Character: HARU, lab assistant: long straight pink hair with a navy-blue streak in the center of the bangs and navy streaks down the lengths, two hair buns on top, one ahoge strand, big blue eyes, lavender hoodie under an open white lab coat, blue jeans, lavender sneakers.
+Character: SIA, intern: waist-long straight jet-black hair with side-swept bangs, calm gray eyes, small silver drop earrings, long-sleeved charcoal-black long dress with puffed shoulders and white lace cuffs, white high collar with a large gray bow, ankle-long white frilled apron. Nothing on her hair.
+Scene: a simple thumbnail that reads well at a small size. A white coordinate room with one very large pixel globe in the center, drawn as in reference image 3: a drooping red-orange path and a golden path arching to the north between two pins, and a green axis through the north pole. HARU waves from the left edge, SIA holds a wooden ruler at the right edge. Lots of clean white space and no small details.
+Draw each character once, and only the characters named above.
+The human women are adults in their early twenties, about 7 heads tall.
+No text, letters, numbers or logos in the image.

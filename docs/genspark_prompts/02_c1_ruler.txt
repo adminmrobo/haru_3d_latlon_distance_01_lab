@@ -1,0 +1,12 @@
+Illustration, wide 16:9. A single comic scene without panel borders.
+Style: detailed 16-bit SNES-era RPG pixel art, crisp hard pixel edges, limited palette, clean thick dark outlines, dithering shading.
+Reference image 1: identity sheet, left SIA, right MOA.
+Reference image 2: the flat map, its continents and pin positions.
+Reference image 3: pixel-art style, line weight and color mood only; do not copy its characters, fish or composition.
+Character: SIA, intern: waist-long straight jet-black hair with side-swept bangs, calm gray eyes, small silver drop earrings, long-sleeved charcoal-black long dress with puffed shoulders and white lace cuffs, white high collar with a large gray bow, ankle-long white frilled apron. Nothing on her hair.
+Character: MOA, intern: waist-long ash-beige hair with slightly wavy ends and even bangs, white frilled headband with a white ribbon above her left ear, big round amber eyes, white shirt with a red-and-navy plaid ribbon tie, camel knit cardigan, white frilled apron, black skirt.
+Scene: a large flat world map (Europe to East Asia, continents shaped as in reference image 2) with a red pin in Korea and a blue pin in Britain hangs on a bright white lab wall. SIA stands on tiptoe and holds one long straight wooden ruler against the map so that it joins the two pins. On a monitor beside the map, MOA waves from a rainy European city street with a suitcase. Bright, friendly mood.
+Reference images that show several characters side by side are only identity sheets; do not copy their side-by-side layout.
+Draw each character once, and only the characters named above.
+The human women are adults in their early twenties, about 7 heads tall.
+No text, letters, numbers or logos in the image.

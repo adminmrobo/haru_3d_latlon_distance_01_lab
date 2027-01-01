@@ -1,0 +1,10 @@
+Illustration, wide 16:9. A single comic scene without panel borders.
+Style: detailed 16-bit SNES-era RPG pixel art, crisp hard pixel edges, limited palette, clean thick dark outlines, dithering shading.
+Reference image 1: identity sheet, left the FRUIT FLY RESEARCHER, right JUPANBOT.
+Reference image 2: pixel-art style, line weight and color mood only; do not copy its characters, fish or composition.
+Character: FRUIT FLY RESEARCHER: small anthropomorphic fruit fly, big red compound eyes, blue-and-gold helmet with pink and blue cable antennae, translucent wings, black body in a white lab coat.
+Character: JUPANBOT: boxy beige retro robot, dark-green CRT monitor face with a simple light-green pixel expression, short antenna with a small dark-brown tip, gray segmented arms, tank treads, holding a wooden abacus.
+Scene: on a cream lab table the FRUIT FLY RESEARCHER presses a whole orange peel flat with both hands; the peel has clearly split into pointed segments with wide gaps between them, because a round skin cannot lie flat. One whole round orange with a thin line drawn around its middle sits beside it. JUPANBOT leans in from the right with a surprised sweat-drop pixel face. Bright white lab, curious and light mood.
+Reference images that show several characters side by side are only identity sheets; do not copy their side-by-side layout.
+Draw each character once, and only the characters named above.
+No text, letters, numbers or logos in the image.
